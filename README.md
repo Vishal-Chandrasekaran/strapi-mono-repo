@@ -52,27 +52,6 @@ project/
 - **Deployment**: Vercel (one click)
 - **Styling**: Tailwind CSS
 
-## POC Phases
-
-### Phase 1 — Setup (Day 1)
-- Scaffold project with create-strapi-app
-- Connect to PostgreSQL database
-- Verify admin panel loads
-
-### Phase 2 — Collections (Day 1–2)
-- Define Events, Users, Subscriptions content-types
-- Configure access control (public can read events, only admin can write)
-- Test REST API via Postman (GET /api/events, POST /api/events)
-
-### Phase 3 — Frontend (Day 2–3)
-- Build /events list page
-- Build /events/[slug] detail page
-- Basic subscribe button (creates a Subscription record)
-
-### Phase 4 — Validate (Day 3)
-- Content manager creates an event in admin → appears on frontend ✅
-- User subscribes to event → record appears in admin ✅
-- REST API returns events JSON → Native app ready ✅
 
 ## What This POC Proves
 
